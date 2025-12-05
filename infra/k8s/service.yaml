@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: elastic-panini-5df037ba9c-srv
+spec:
+  selector:
+    app: elastic-panini-5df037ba9c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
